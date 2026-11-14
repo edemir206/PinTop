@@ -1,0 +1,12 @@
+# Compiled binaries (published via GitHub Releases)
+*.exe
+*.pdb
+*.dll
+
+# Local IDE / OS files
+.vs/
+.vscode/
+*.user
+*.suo
+Thumbs.db
+Desktop.ini
