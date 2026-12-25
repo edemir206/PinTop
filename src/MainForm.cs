@@ -744,7 +744,7 @@ namespace PinTop
                 _menuLangEn.Checked = langCode == "en";
                 _menuLangPt.Checked = langCode == "pt";
                 _menuLangEs.Checked = langCode == "es";
-            _menuLangZhCn.Checked = langCode == "zh-cn";
+                _menuLangZhCn.Checked = langCode == "zh-cn";
                 _menuStartWithWindows.Checked = startWithWin;
                 _menuStartWithWindows.Text = Strings.MenuStartWithWindows;
                 _menuRunAsAdmin.Text = Strings.MenuRunAsAdmin;
