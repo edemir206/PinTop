@@ -34,6 +34,7 @@ namespace PinTop
         private ToolStripMenuItem _menuLangEn;
         private ToolStripMenuItem _menuLangPt;
         private ToolStripMenuItem _menuLangEs;
+        private ToolStripMenuItem _menuLangZhCn;
         private ToolStripMenuItem _menuStartWithWindows;
         private ToolStripMenuItem _menuRunAsAdmin;
         private ToolStripMenuItem _menuExit;
@@ -247,6 +248,7 @@ namespace PinTop
             _cmbLanguage.Items.Add(new LanguageOption("en", "English"));
             _cmbLanguage.Items.Add(new LanguageOption("pt", "Português"));
             _cmbLanguage.Items.Add(new LanguageOption("es", "Español"));
+            _cmbLanguage.Items.Add(new LanguageOption("zh-cn", "简体中文"));
             _cmbLanguage.SelectedIndexChanged += OnLanguageComboChanged;
 
             _lblTip = new Label();
@@ -369,11 +371,14 @@ namespace PinTop
             _menuLangPt.Click += delegate { SetLanguage("pt"); };
             _menuLangEs = new ToolStripMenuItem("Español");
             _menuLangEs.Click += delegate { SetLanguage("es"); };
+            _menuLangZhCn = new ToolStripMenuItem("简体中文");
+            _menuLangZhCn.Click += delegate { SetLanguage("zh-cn"); };
 
             _menuLanguage.DropDownItems.Add(_menuLangAuto);
             _menuLanguage.DropDownItems.Add(_menuLangEn);
             _menuLanguage.DropDownItems.Add(_menuLangPt);
             _menuLanguage.DropDownItems.Add(_menuLangEs);
+            _menuLanguage.DropDownItems.Add(_menuLangZhCn);
 
             _menuStartWithWindows = new ToolStripMenuItem();
             _menuStartWithWindows.Click += delegate { ToggleStartWithWindows(); };
@@ -739,6 +744,7 @@ namespace PinTop
                 _menuLangEn.Checked = langCode == "en";
                 _menuLangPt.Checked = langCode == "pt";
                 _menuLangEs.Checked = langCode == "es";
+            _menuLangZhCn.Checked = langCode == "zh-cn";
                 _menuStartWithWindows.Checked = startWithWin;
                 _menuStartWithWindows.Text = Strings.MenuStartWithWindows;
                 _menuRunAsAdmin.Text = Strings.MenuRunAsAdmin;
