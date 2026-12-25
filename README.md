@@ -39,7 +39,7 @@ Prefer zero extra title-bar icons? Turn off **Show pin icon on windows** in the 
 
 ## Features
 
-- **Multi-Language UI (`EN` / `PT` / `ES`):** Automatically detects your Windows display language on first launch (English, Português, Español — defaulting to English for other locales), with instant switching from the Control Panel or tray menu.
+- **Multi-Language UI (`EN` / `PT` / `ES` / `ZH-CN`):** Automatically detects your Windows display language on first launch (English, Português, Español, 简体中文 — defaulting to English for other locales), with instant switching from the Control Panel or tray menu.
 
 - **Native-looking Title Bar Pin Button:** Automatically places an adaptive light/dark pushpin button directly to the left of the **Minimize** button across standard Win32, UWP, WinUI, and custom-chrome apps (Chrome, Edge, VS Code, Electron, etc.).
 - **Instant Enable / Disable & Iconless Mode:**
@@ -102,7 +102,7 @@ PinTop/
 │   ├── TitleBarQuickBar.cs  # Floating Always-on-Top bar beside native title-bar menu
 │   ├── WindowPositioner.cs  # Caption button detection (DWM, TitleBarInfo, bounded UIA)
 │   ├── AppSettings.cs       # INI persistence & Windows startup integration
-│   ├── Strings.cs           # Auto-detected EN / PT / ES localization strings
+│   ├── Strings.cs           # Auto-detected EN / PT / ES / ZH-CN localization strings
 │   └── NativeMethods.cs     # Win32 / DWM / GDI+ P/Invoke definitions
 ├── docs/
 │   ├── demo-workflow.gif
